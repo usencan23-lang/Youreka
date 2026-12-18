@@ -1,0 +1,6 @@
+{
+  "name": "KasirToko — Kasir & Manajemen Stok",
+  "description": "Aplikasi kasir POS offline-first dengan penyimpanan lokal, backup JSON & foto, laporan keuangan harian, PDF rekap stok & modal/keuntungan, dan cetak struk Bluetooth thermal.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
